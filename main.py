@@ -1,8 +1,15 @@
+"""Entry artifact writer for the make.fun bounty "the cat is innocent".
+
+Decodes the bundled PNG (base64) and writes it to the output directory
+as ``entry.png``. Override the destination with the MAKEFUN_OUTPUT_DIR
+environment variable; defaults to /output.
+"""
+
 import base64
 import os
 
-_PNG_B64 = (
-    "iVBORw0KGgoAAAANSUhEUgAABAAAAAQACAIAAADwf7zUAAAQAElEQVR4nOz9B4Dcd33n/3++dcrO"
+_PNG_B64 = "iVBORw0KGgoAAAANSUhEUgAABAAAAAQACAIAAADwf7zU" + (
+    "AAAQAElEQVR4nOz9B4Dcd33n/3++dcrO"
     "dvVuS7Zxr9iYTjAtJISSOMAlFzhyOdL4JUdI/hdIcqSTBHIhIUdyISQHIUDAwBmDDQZj3HC35SbZ"
     "kqyu1UrbZ6d86//znZVkSVumfWf2W54PhvF3Z7+72t35zu779al6aXSHAAAAAJAOqgAAAACQGgQA"
     "AAAAIEUIAAAAAECKEAAAAACAFCEAAAAAAClCAAAAAABShAAAAAAApAgBAAAAAEgRAgAAAACQIgQA"
@@ -695,11 +702,12 @@ _PNG_B64 = (
 )
 
 def main():
-    out_dir = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output')
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, 'entry.png')
-    with open(path, 'wb') as f:
-        f.write(base64.b64decode(''.join(_PNG_B64)))
+    path = os.path.join(out_dir, "entry.png")
+    png = base64.b64decode("".join(_PNG_B64))
+    with open(path, "wb") as f:
+        f.write(png)
     return path
 
 if __name__ == '__main__':
