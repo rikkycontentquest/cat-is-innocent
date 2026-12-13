@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0}svg{display:block}</style></head>
+<body>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- floor -->
+  <rect x="0" y="0" width="1024" height="1024" fill="#f6ead8"/>
+  <rect x="0" y="760" width="1024" height="264" fill="#e8d3b0"/>
+  <!-- rug -->
+  <ellipse cx="430" cy="850" rx="380" ry="120" fill="#d98f6a"/>
+  <!-- tipped pot -->
+  <g transform="rotate(-105 720 700)">
+    <path d="M670 640 L770 640 L755 760 L685 760 Z" fill="#c96f4a"/>
+    <ellipse cx="720" cy="640" rx="50" ry="14" fill="#8a4a30"/>
+    <rect x="662" y="676" width="116" height="14" rx="7" fill="#a85535"/>
+  </g>
+  <!-- soil spill -->
+  <ellipse cx="640" cy="780" rx="150" ry="46" fill="#6b4a32"/>
+  <ellipse cx="560" cy="800" rx="70" ry="24" fill="#7d583c"/>
+  <circle cx="740" cy="770" r="18" fill="#5d3f2a"/>
+  <!-- fallen plant stem + leaves -->
+  <path d="M700 700 Q640 720 600 760" stroke="#4e7a3a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <ellipse cx="610" cy="745" rx="34" ry="14" fill="#5d8f45" transform="rotate(-35 610 745)"/>
+  <ellipse cx="655" cy="715" rx="30" ry="12" fill="#5d8f45" transform="rotate(-20 655 715)"/>
+  <!-- pawprint trail from the soil to the cat -->
+  <g fill="#8a6a4f">
+    <g transform="translate(520 800)"><ellipse cx="0" cy="0" rx="13" ry="10"/><circle cx="-11" cy="-12" r="4.5"/><circle cx="-4" cy="-15" r="4.5"/><circle cx="4" cy="-15" r="4.5"/><circle cx="11" cy="-12" r="4.5"/></g>
+    <g transform="translate(455 782)"><ellipse cx="0" cy="0" rx="13" ry="10"/><circle cx="-11" cy="-12" r="4.5"/><circle cx="-4" cy="-15" r="4.5"/><circle cx="4" cy="-15" r="4.5"/><circle cx="11" cy="-12" r="4.5"/></g>
+    <g transform="translate(395 758)"><ellipse cx="0" cy="0" rx="13" ry="10"/><circle cx="-11" cy="-12" r="4.5"/><circle cx="-4" cy="-15" r="4.5"/><circle cx="4" cy="-15" r="4.5"/><circle cx="11" cy="-12" r="4.5"/></g>
+    <g transform="translate(340 730)"><ellipse cx="0" cy="0" rx="13" ry="10"/><circle cx="-11" cy="-12" r="4.5"/><circle cx="-4" cy="-15" r="4.5"/><circle cx="4" cy="-15" r="4.5"/><circle cx="11" cy="-12" r="4.5"/></g>
+  </g>
+  <!-- dusty paw print ON the cat's chest, the final clue -->
+  <g fill="#9c7c5f" transform="translate(470 560)">
+    <ellipse cx="0" cy="0" rx="15" ry="11"/><circle cx="-13" cy="-13" r="5"/><circle cx="-5" cy="-17" r="5"/><circle cx="5" cy="-17" r="5"/><circle cx="13" cy="-13" r="5"/>
+  </g>
+  <!-- cat -->
+  <g>
+    <!-- tail curled -->
+    <path d="M610 780 Q740 820 730 700 Q725 660 700 655" stroke="#ffffff" stroke-width="34" fill="none" stroke-linecap="round"/>
+    <path d="M610 780 Q740 820 730 700" stroke="#f0e6d8" stroke-width="12" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <!-- body -->
+    <ellipse cx="470" cy="700" rx="150" ry="120" fill="#ffffff"/>
+    <!-- front legs -->
+    <rect x="420" y="700" width="42" height="110" rx="20" fill="#ffffff"/>
+    <rect x="500" y="700" width="42" height="110" rx="20" fill="#ffffff"/>
+    <!-- head -->
+    <circle cx="470" cy="500" r="118" fill="#ffffff"/>
+    <!-- ears -->
+    <path d="M375 430 L355 330 L435 385 Z" fill="#ffffff"/>
+    <path d="M565 430 L585 330 L505 385 Z" fill="#ffffff"/>
+    <path d="M378 418 L366 352 L418 388 Z" fill="#f2b8c6"/>
+    <path d="M562 418 L574 352 L522 388 Z" fill="#f2b8c6"/>
+    <!-- closed happy eyes -->
+    <path d="M415 490 Q432 505 450 490" stroke="#333333" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M495 490 Q512 505 530 490" stroke="#333333" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <!-- muzzle + smile -->
+    <path d="M470 522 L470 540" stroke="#333333" stroke-width="5" stroke-linecap="round"/>
+    <path d="M470 540 Q455 555 442 542" stroke="#333333" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M470 540 Q485 555 498 542" stroke="#333333" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <path d="M400 525 L330 515 M400 540 L332 545 M540 525 L610 515 M540 540 L608 545" stroke="#b9b0a4" stroke-width="4" stroke-linecap="round"/>
+    <!-- the yellow feather stuck on the whisker, the single visual clue -->
+    <g transform="rotate(-30 600 520)">
+      <path d="M560 520 Q590 495 640 500 Q620 535 575 540 Z" fill="#f2c94c"/>
+      <path d="M560 520 L640 500" stroke="#d9a520" stroke-width="3"/>
+    </path>
+    </g>
+    <!-- blush -->
+    <ellipse cx="405" cy="532" rx="16" ry="9" fill="#f6c6cf" opacity="0.8"/>
+    <ellipse cx="535" cy="532" rx="16" ry="9" fill="#f6c6cf" opacity="0.8"/>
+    <!-- chest patch slightly grey to sit naturally -->
+    <ellipse cx="470" cy="740" rx="80" ry="60" fill="#fbf7f0"/>
+  </g>
+  <!-- a single crumb of soil on the floor by the paw -->
+  <circle cx="560" cy="812" r="6" fill="#5d3f2a"/>
+</svg>
+</body></html>
